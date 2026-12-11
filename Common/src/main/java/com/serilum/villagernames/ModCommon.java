@@ -1,7 +1,7 @@
 package com.serilum.villagernames;
 
-import com.natamus.collective.config.DuskConfigCustomFile;
-import com.natamus.collective.config.GenerateJSONFiles;
+import com.serilum.collective.config.DuskConfigCustomFile;
+import com.serilum.collective.config.GenerateJSONFiles;
 import com.serilum.villagernames.config.ConfigHandler;
 import com.serilum.villagernames.data.Variables;
 import com.serilum.villagernames.util.Names;

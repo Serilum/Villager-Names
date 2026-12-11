@@ -2,17 +2,17 @@ package com.serilum.villagernames.cmds;
 import com.serilum.villagernames.util.Reference;
 
 import com.mojang.brigadier.CommandDispatcher;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.villagernames.util.Util;
 import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.Commands;
-import net.minecraft.server.permissions.Permissions;
 
 public class CommandVillagernames {
 	public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
 		dispatcher.register(Commands.literal("villagernames")
-			.requires((iCommandSender) -> iCommandSender.permissions().hasPermission(Permissions.COMMANDS_ADMIN))
+			.requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ADMINS))
 			.executes((command) -> {
 				sendUsage(command.getSource());
 				return 1;

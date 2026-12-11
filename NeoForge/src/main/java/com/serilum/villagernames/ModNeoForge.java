@@ -1,7 +1,7 @@
 package com.serilum.villagernames;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.villagernames.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.villagernames.neoforge.events.NeoForgeVillagerEvent;
 import com.serilum.villagernames.util.Reference;

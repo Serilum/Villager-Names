@@ -1,8 +1,8 @@
 package com.serilum.villagernames.events;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.StringFunctions;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.StringFunctions;
 import com.serilum.villagernames.data.Variables;
 import com.serilum.villagernames.util.Names;
 import com.serilum.villagernames.util.Reference;

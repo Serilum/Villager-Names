@@ -1,7 +1,7 @@
 package com.serilum.villagernames.util;
 
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.villagernames.config.ConfigHandler;
 import com.serilum.villagernames.data.Variables;
 import net.minecraft.network.chat.Component;

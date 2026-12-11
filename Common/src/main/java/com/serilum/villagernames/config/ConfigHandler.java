@@ -1,6 +1,6 @@
 package com.serilum.villagernames.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.villagernames.util.Reference;
 
 import java.util.Arrays;

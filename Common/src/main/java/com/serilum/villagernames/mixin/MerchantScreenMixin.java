@@ -1,6 +1,6 @@
 package com.serilum.villagernames.mixin;
 
-import com.natamus.collective.functions.ScreenFunctions;
+import com.serilum.collective.functions.ScreenFunctions;
 import com.serilum.villagernames.config.ConfigHandler;
 import com.serilum.villagernames.util.Util;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -22,8 +22,8 @@ public abstract class MerchantScreenMixin extends AbstractContainerScreen<Mercha
 		super(merchantMenu, inventory, component);
 	}
 
-	@Inject(method = "extractLabels(Lnet/minecraft/client/gui/GuiGraphicsExtractor;II)V", at = @At(value = "HEAD"))
-	protected void extractLabels(GuiGraphicsExtractor graphics, int xm, int ym, CallbackInfo ci) {
+	@Inject(method = "extractLabels(Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V", at = @At(value = "HEAD"))
+	protected void extractLabels(GuiGraphicsExtractor graphics, CallbackInfo ci) {
 		if (!ConfigHandler.showProfessionOnTradeScreen) {
 			return;
 		}
@@ -36,7 +36,7 @@ public abstract class MerchantScreenMixin extends AbstractContainerScreen<Mercha
 		ScreenFunctions.setMerchantScreenTitle((MerchantScreen)(Object)this, newTitle);
 	}
 
-	@ModifyVariable(method = "extractLabels(Lnet/minecraft/client/gui/GuiGraphicsExtractor;II)V", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/Font;width(Lnet/minecraft/network/chat/FormattedText;)I", ordinal = 0))
+	@ModifyVariable(method = "extractLabels(Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/Font;width(Lnet/minecraft/network/chat/FormattedText;)I", ordinal = 0))
 	public Component extractLabels_component(Component titleAndLevel) {
 		if (ConfigHandler.hideMerchantLevelTradeScreen) {
 			MutableComponent newTitle = Util.getTradeScreenTitle();

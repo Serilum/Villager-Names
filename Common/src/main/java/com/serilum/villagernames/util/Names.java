@@ -1,8 +1,8 @@
 package com.serilum.villagernames.util;
 
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.DataFunctions;
-import com.natamus.collective.functions.StringFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.DataFunctions;
+import com.serilum.collective.functions.StringFunctions;
 import com.serilum.villagernames.config.ConfigHandler;
 
 import java.io.File;

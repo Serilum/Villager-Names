@@ -1,7 +1,7 @@
 package com.serilum.villagernames;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.villagernames.cmds.CommandVillagernames;
 import com.serilum.villagernames.events.VillagerEvent;
 import com.serilum.villagernames.util.Reference;
